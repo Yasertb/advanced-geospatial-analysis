@@ -37,3 +37,6 @@ Thumbs.db
 # Downloaded source data pending redistribution review
 /P01_River_Water_Quality/data/
 /P02_Ecosystem_Services/data/
+
+# Locally generated analysis outputs
+/outputs/

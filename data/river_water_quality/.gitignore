@@ -1,0 +1,4 @@
+# Locally downloaded and generated datasets
+/raw/
+/processed/
+.ipynb_checkpoints/
